@@ -23,3 +23,6 @@ document.getElementById("btnAgregar").addEventListener("click", () => {
   agregarItem("Nuevo ítem");
 });
 
+console.log("Botón listo para agregar elementos");
+
+
